@@ -19,6 +19,7 @@ const ORIGIN = 'https://calc.a2cons.com';
 const APP_STORE_LIVE = true;
 const APP_STORE = 'https://apps.apple.com/app/id6831422602';
 const PLAY = 'https://play.google.com/store/apps/details?id=com.a2cons.calc';
+const WEB = '/app/';
 const YEAR = 2026;
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -28,6 +29,7 @@ const badges = `<div class="badges">
     ? `<a href="${APP_STORE}"><img src="/img/app-store.svg" width="132" height="44" alt="Download on the App Store"></a>`
     : '<span class="soon">Coming soon<small>to the App Store, iPhone, iPad and Mac</small></span>'}
   <a href="${PLAY}"><img src="/img/google-play.png" width="148" height="44" alt="Get it on Google Play"></a>
+  <a class="web-badge" href="${WEB}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span><small>Use it in your</small>Browser</span></a>
 </div>`;
 
 function layout({ path, title, description, section, head = '', body, scripts = '' }) {
@@ -65,6 +67,7 @@ ${APP_STORE_LIVE ? '<meta name="apple-itunes-app" content="app-id=6831422602">\n
       ${nav('/#features', 'Features', 'features', 'wide')}
       ${nav('/guide/', 'Guide', 'guide')}
       ${nav('/support/', 'Support', 'support')}
+      <a class="wide" href="${WEB}">Web app</a>
       <a class="top-get" href="/#get">Get the app</a>
     </nav>
   </div>
@@ -79,6 +82,7 @@ ${body}
     <nav class="foot-nav" aria-label="More">
       <a href="/guide/">Guide</a>
       <a href="/support/">Support</a>
+      <a href="${WEB}">Web version</a>
       <a href="/terms/">Terms of Use</a>
       <a href="/privacy/">Privacy Policy</a>
       <a href="https://github.com/a2cons-com/a2calc">Source code</a>

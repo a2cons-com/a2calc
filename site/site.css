@@ -91,6 +91,15 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
 .btn-line:hover { border-color: var(--green); color: var(--green); }
 .badges { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .badges img { height: 44px; width: auto; }
+.web-badge {
+  display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 14px 0 11px;
+  box-sizing: border-box; border-radius: 8px; background: #000; color: #fff; border: 1px solid #a6a6a6;
+  text-decoration: none; font-weight: 600; font-size: 1.05rem; line-height: 1.05;
+}
+.web-badge span { display: flex; flex-direction: column; }
+.web-badge small { font-size: 0.62rem; font-weight: 500; letter-spacing: 0.02em; }
+.web-badge svg { fill: none; stroke: currentColor; stroke-width: 1.6; }
+.web-badge:hover { filter: brightness(1.25); }
 .soon {
   display: inline-flex; flex-direction: column; justify-content: center; height: 44px; padding: 0 14px; border-radius: 9px;
   background: var(--ink); color: var(--bg); font-weight: 600; font-size: 0.82rem; line-height: 1.15;
