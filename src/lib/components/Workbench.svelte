@@ -211,8 +211,10 @@
 		display: none;
 	}
 	/* Not pinned: scrolls away with the page. */
+	/* (static, not relative: the top offset is only for sticking, and
+	   would push the drawing down over the inputs). */
 	.pv.loose {
-		position: relative;
+		position: static;
 	}
 
 	/* Small on a phone: a floating window in a corner, over the inputs. */
