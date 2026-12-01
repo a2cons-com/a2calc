@@ -1,7 +1,8 @@
 # Windows app: built on GitHub's Windows runners with Tauri (system
 # WebView2, nothing bundled but the web build). A pushed version tag
 # (v0.1.2) builds and attaches the installer and a standalone .exe to that
-# tag's GitHub release; changes to the Windows app build without releasing.
+# tag's GitHub release, as a draft to publish by hand; changes to the
+# Windows app build without releasing.
 name: Windows
 
 on:
@@ -78,3 +79,5 @@ jobs:
         with:
           files: dist-windows/*.exe
           fail_on_unmatched_files: true
+          # A draft: the owner publishes it on GitHub when he releases.
+          draft: true
