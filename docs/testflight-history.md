@@ -485,3 +485,15 @@ What changed
 What to check
 
 - Switch between Hide, Small, Large and Float in a few tools, and turn Pin on and off for Small and Large; scroll and make sure each stays or goes as set, and is remembered after leaving the tool.
+
+## 0.2.18 (165), 2026-12-01
+
+Hiding or unpinning the drawing no longer covers the results card.
+
+What changed
+
+- With the drawing hidden, or Small or Large not pinned, the drawing and its Hide / Small / Large bar sat lower than they should and covered the top of the results card, with an empty strip above. They now sit right under the buttons at the top.
+
+What to check
+
+- In Stairs and a couple of other takeoffs: Hide, then Small and Large with Pin off, then scroll. Nothing should overlap the results card and there should be no empty strip.
